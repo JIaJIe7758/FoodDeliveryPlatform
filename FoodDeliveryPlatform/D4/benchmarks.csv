@@ -1,0 +1,11 @@
+query_id,database,stage,execution_time_ms,planning_time_ms,cost_or_docs_examined,scan_type,speedup_ratio
+Q1,MongoDB,Before_Optimization,19.67,N/A,12000 docs,COLLSCAN,1.0x
+Q2,MongoDB,Before_Optimization,19.00,N/A,12000 docs,COLLSCAN,1.0x
+Q3,MongoDB,Before_Optimization,36.33,N/A,12000 docs,COLLSCAN,1.0x
+Q4,MongoDB,Before_Optimization,22.67,N/A,12000 docs,COLLSCAN,1.0x
+Q5,MongoDB,Before_Optimization,9962.33,N/A,9432200 docs,COLLSCAN,1.0x
+Q6,MongoDB,Before_Optimization,16.33,N/A,12000 docs,COLLSCAN,1.0x
+Q7,MongoDB,Before_Optimization,14.00,N/A,12000 docs,COLLSCAN,1.0x
+Q8,MongoDB,Before_Optimization,11.00,N/A,12000 docs,COLLSCAN,1.0x
+Q9,MongoDB,Before_Optimization,25.33,N/A,10250 docs,COLLSCAN,1.0x
+Q10,MongoDB,Before_Optimization,1.67,N/A,500 docs,COLLSCAN,1.0x
