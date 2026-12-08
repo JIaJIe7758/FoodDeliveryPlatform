@@ -19,3 +19,17 @@ Q7,PostgreSQL,Before_Optimization,10.66,0.68,885.18,Seq scan,1.0x
 Q8,PostgreSQL,Before_Optimization,4.15,0.20,570.98,Seq scan,1.0x
 Q9,PostgreSQL,Before_Optimization,8.33,0.34,345.39,Seq scan,1.0x
 Q10,PostgreSQL,Before_Optimization,355.59,0.49,99795.26,Seq scan,1.0x
+Q5,MongoDB,After_Rewriting_Only,24.33,N/A,12200 docs,COLLSCAN,409.5x
+Q6,MongoDB,After_Rewriting_Only,11.67,N/A,12000 docs,COLLSCAN,1.4x
+Q3,MongoDB,After_Index_Only,60.00,N/A,10000 docs,IXSCAN,1.4x
+Q5,MongoDB,After_Index_Only,157.67,N/A,11220 docs,COLLSCAN + IXSCAN,63.2x
+Q6,MongoDB,After_Index_Only,7.33,N/A,1818 docs,IXSCAN,2.2x
+Q8,MongoDB,After_Index_Only,3.33,N/A,1000 docs,IXSCAN,3.3x
+Q8,MongoDB,After_Index_Only,3.67,N/A,1000 docs,IXSCAN (hashed),3.0x
+Q10,MongoDB,After_Index_Only,2.33,N/A,167 docs,IXSCAN,0.7x
+Q3,MongoDB,After_Full_Optimization,54.00,N/A,10000 docs,IXSCAN,1.6x
+Q5,MongoDB,After_Full_Optimization,5.67,N/A,200 docs,DISTINCT_SCAN + COLLSCAN,1757.0x
+Q6,MongoDB,After_Full_Optimization,8.00,N/A,1818 docs,IXSCAN,2.0x
+Q8,MongoDB,After_Full_Optimization,3.67,N/A,1000 docs,IXSCAN,3.0x
+Q10,MongoDB,After_Full_Optimization,1.67,N/A,167 docs,IXSCAN,1.0x
+
