@@ -1,14 +1,14 @@
 query_id,database,stage,execution_time_ms,planning_time_ms,cost_or_docs_examined,scan_type,speedup_ratio
-Q1,PostgreSQL,Before_Optimization,24.16,0.729,1039,Seq scan,1.0x
-Q2,PostgreSQL,Before_Optimization,21.971,0.615,1541,Seq scan,1.0x
-Q3,PostgreSQL,Before_Optimization,31.713,1.492,1287,Seq scan,1.0x
-Q4,PostgreSQL,Before_Optimization,13.23,0.410,678.95,Seq scan,1.0x
+Q1,PostgreSQL,Before_Optimization,7.79,0.276,1039,Seq scan,1.0x
+Q2,PostgreSQL,Before_Optimization,7.18,0.356,1516,Seq scan,1.0x
+Q3,PostgreSQL,Before_Optimization,11.51,0.639,1287,Seq scan,1.0x
+Q4,PostgreSQL,Before_Optimization,1.945,0.220,678.95,Seq scan,1.0x
 Q5,PostgreSQL,Before_Optimization,4.61,0.47,373.05,Seq scan,1.0x
-Q6,PostgreSQL,Before_Optimization,7.82,0.61,833.84,Seq scan,1.0x
-Q7,PostgreSQL,Before_Optimization,10.66,0.68,885.18,Seq scan,1.0x
-Q8,PostgreSQL,Before_Optimization,4.15,0.20,570.98,Seq scan,1.0x
-Q9,PostgreSQL,Before_Optimization,8.33,0.34,345.39,Seq scan,1.0x
-Q10,PostgreSQL,Before_Optimization,355.59,0.49,99795.26,Seq scan,1.0x
+Q6,PostgreSQL,Before_Optimization,3.114,0.402,833.84,Seq scan,1.0x
+Q7,PostgreSQL,Before_Optimization,4.269,0.259,885.18,Seq scan,1.0x
+Q8,PostgreSQL,Before_Optimization,1.384,0.088,570.98,Seq scan,1.0x
+Q9,PostgreSQL,Before_Optimization,3.550,0.201,345.39,Seq scan,1.0x
+Q10,PostgreSQL,Before_Optimization,205.252,0.217,99795.26,Seq scan,1.0x
 Q1,MongoDB,Before_Optimization,19.67,N/A,12000 docs,COLLSCAN,1.0x
 Q2,MongoDB,Before_Optimization,19.00,N/A,12000 docs,COLLSCAN,1.0x
 Q3,MongoDB,Before_Optimization,86.33,N/A,12000 docs,COLLSCAN,1.0x
