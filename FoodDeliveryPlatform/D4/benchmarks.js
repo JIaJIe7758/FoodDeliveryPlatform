@@ -15,6 +15,7 @@ db.orders.aggregate([
   { $limit: 10 }
 ]).explain("executionStats");
 
+
 //Query 4. Revenue and number of completed orders per restaurant.
 db.orders.aggregate([
   { $match: { status: "delivered" } },
@@ -34,6 +35,18 @@ db.orders.aggregate([
   { $unwind: "$items" },
   { $group: {
       _id: { dish: "$items.name", food_type: "$restaurant.food_type" },
+      units_sold: { $sum: "$items.quantity" }
+  }},
+  { $sort: { units_sold: -1 } },
+  { $limit: 10 }
+]).explain("executionStats");
+
+//Query 5 modified. Which menu items are the best-sellers and what is their food type?
+db.orders.aggregate([
+  { $match: { status: "delivered" } },
+  { $unwind: "$items" },
+  { $group: {
+      _id: { menu_item_id: "$items.menu_item_id", dish: "$items.name", food_type:"$restaurant.food_type" },
       units_sold: { $sum: "$items.quantity" }
   }},
   { $sort: { units_sold: -1 } },
