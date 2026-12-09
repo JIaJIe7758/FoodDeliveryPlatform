@@ -3,12 +3,25 @@ Q1,PostgreSQL,Before_Optimization,7.79,0.276,1039,Seq scan,1.0x
 Q2,PostgreSQL,Before_Optimization,7.18,0.356,1516,Seq scan,1.0x
 Q3,PostgreSQL,Before_Optimization,11.51,0.639,1287,Seq scan,1.0x
 Q4,PostgreSQL,Before_Optimization,1.945,0.220,678.95,Seq scan,1.0x
-Q5,PostgreSQL,Before_Optimization,4.61,0.47,373.05,Seq scan,1.0x
+Q5,PostgreSQL,Before_Optimization,1.994,0.312,373.05,Seq scan,1.0x
 Q6,PostgreSQL,Before_Optimization,3.114,0.402,833.84,Seq scan,1.0x
 Q7,PostgreSQL,Before_Optimization,4.269,0.259,885.18,Seq scan,1.0x
 Q8,PostgreSQL,Before_Optimization,1.384,0.088,570.98,Seq scan,1.0x
 Q9,PostgreSQL,Before_Optimization,3.550,0.201,345.39,Seq scan,1.0x
 Q10,PostgreSQL,Before_Optimization,205.252,0.217,99795.26,Seq scan,1.0x
+Q3,PostgreSQL,After_Rewriting_Only,6.622,0.402,1042.10,Seq scan,1.7x
+Q5,PostgreSQL,After_Index_Only,0.802,0.261,297.55,Seq scan,2.5x
+Q6,PostgreSQL,After_Rewriting_Only,2.661,0.254,831.51,Seq scan,1.2x
+Q8,PostgreSQL,After_Index_Only,0.318,0.124,56.25,Seq scan,4.6x
+Q10,PostgreSQL,After_Rewriting_Only,4.062,0.333,461.60,Seq scan,50.1x
+Q6,PostgreSQL,After_Index_Only,2.534,0.288,670.39,Seq scan,1.2x
+Q10,PostgreSQL,After_Index_Only,2.285,0.397,446.50,Seq scan,90.0x
+Q3,PostgreSQL,After_Full_Optimization,6.628,0.409,1042.10,Seq scan,1.7x
+Q5,PostgreSQL,After_Full_Optimization,0.802,0.261,297.55,Seq scan,2.5x
+Q6,PostgreSQL,After_Full_Optimization,2.309,0.283,668.05,Seq scan,1.2x
+Q8,PostgreSQL,After_Full_Optimization,0.318,0.124,56.25,Seq scan,4.6x
+Q10,PostgreSQL,After_Full_Optimization,2.245,0.438,422.33,Seq scan,91x
+
 Q1,MongoDB,Before_Optimization,19.67,N/A,12000 docs,COLLSCAN,1.0x
 Q2,MongoDB,Before_Optimization,19.00,N/A,12000 docs,COLLSCAN,1.0x
 Q3,MongoDB,Before_Optimization,86.33,N/A,12000 docs,COLLSCAN,1.0x
@@ -32,4 +45,5 @@ Q5,MongoDB,After_Full_Optimization,5.67,N/A,200 docs,DISTINCT_SCAN + COLLSCAN,17
 Q6,MongoDB,After_Full_Optimization,8.00,N/A,1818 docs,IXSCAN,2.0x
 Q8,MongoDB,After_Full_Optimization,3.67,N/A,1000 docs,IXSCAN,3.0x
 Q10,MongoDB,After_Full_Optimization,1.67,N/A,167 docs,IXSCAN,1.0x
+
 
