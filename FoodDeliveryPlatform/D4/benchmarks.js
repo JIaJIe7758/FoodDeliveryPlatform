@@ -211,7 +211,7 @@ db.orders.dropIndex("status_1");
 
 //Q5 (Query 7 on MongoDB D3)
 
-db.orders.createIndex({"items.menu_item_id: 1"});
+db.orders.createIndex({"items.menu_item_id": 1});
 
 db.restaurants.aggregate([
   { $unwind: "$menu" },
@@ -284,7 +284,7 @@ db.drivers.aggregate([
 db.drivers.dropIndex("location_sharing_consent_1_availability_1");
 
 
-//2.3. Full optimization
+//3. Full optimization
 //Final versions of the queries with the indexes, and with the 
 // rewritten versions of the queries (expect queries Q3, Q8 and Q10).
 
@@ -306,11 +306,11 @@ db.orders.aggregate([
 ]).explain("executionStats");
 
 //Q5 (Query 7 on MongoDB D3)
-const ordered_dishes = db.orders.distinct("items.menu_item_id");
+const ordered_dishes_final = db.orders.distinct("items.menu_item_id");
 db.orders.explain("executionStats").distinct("items.menu_item_id");
 db.restaurants.aggregate([
   {$unwind: "$menu"},
-  {$match: { "menu.is_available": true, "menu.menu_item_id": { $nin: ordered_dishes } }},
+  {$match: { "menu.is_available": true, "menu.menu_item_id": { $nin: ordered_dishes_final } }},
   {$project: { _id: 0, restaurant: "$name", dish: "$menu.name", price: "$menu.price" }}
 ]).explain("executionStats");
 
