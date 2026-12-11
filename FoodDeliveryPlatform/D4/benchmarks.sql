@@ -271,7 +271,7 @@ THEN 'Before driver assigned'
 ELSE 'After driver assigned' END;
 
 
---2.3. Full Optimization
+--3. Full Optimization
 --Final versions of the queries with the indexes, and with the 
 --rewritten versions of the queries (expect queries Q5 and Q8).
 DROP INDEX IF EXISTS idx_customer_order_cancelled;
