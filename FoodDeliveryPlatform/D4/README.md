@@ -46,7 +46,7 @@ In this phase of the project, we analysed and compared the performance of the Fo
    - **1. Baseline queries:** Measure the initial performance of the 10 equivalent queries without the additional D4 indexes. Use the modified version of Q3 for the comparison with PostgreSQL.
    - **2.1. Rewriting Only:** Test the rewritten aggregation queries.
    - **2.2. Index Only:** Test the original queries with indexes, including alternative index types.
-   - **3. Full Optimization:** Test the final versions of the 5 selected queries with their corresponding optimizations.
+   - **2.3. Full Optimization:** Test the final versions of the 5 selected queries with their corresponding optimizations.
 6. The `indexes.js` file contains the indexes designed for MongoDB. Run it after the benchmark if the final indexes have been removed by the cleanup commands.
 7. The `optimization.js` file contains the final versions of the 5 optimized queries without the profiling commands.
 
