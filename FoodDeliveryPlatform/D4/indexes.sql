@@ -1,3 +1,9 @@
+DROP INDEX IF EXISTS idx_order_item_menu_item_id;
+DROP INDEX IF EXISTS idx_customer_order_cancelled;
+DROP INDEX IF EXISTS idx_order_item_sales;
+DROP INDEX IF EXISTS idx_review_negative_order;
+DROP INDEX IF EXISTS idx_driver_location_driver_time;
+
 --Q5
 CREATE INDEX idx_order_item_menu_item_id
 ON order_item (menu_item_id);
