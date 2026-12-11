@@ -19,7 +19,6 @@ db.orders.aggregate([
 //Rewritten. The orders are now read only once with distinct instead of one $lookup per dish.
 //It uses an index on items.menu_item_id
 const ordered_dishes = db.orders.distinct("items.menu_item_id");
-db.orders.explain("executionStats").distinct("items.menu_item_id");
 db.restaurants.aggregate([
   {$unwind: "$menu"},
   {$match: { "menu.is_available": true, "menu.menu_item_id": { $nin: ordered_dishes } }},
