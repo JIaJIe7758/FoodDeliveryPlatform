@@ -24,7 +24,7 @@ In this phase of the project, we analysed and compared the performance of the Fo
    - **1. Baseline queries:** Measure the initial performance of the 10 equivalent queries without the additional D4 indexes.
    - **2.1. Rewriting Only:** Test the rewritten queries without additional indexes.
    - **2.2. Index Only:** Test the original queries with the corresponding indexes.
-   - **2.3. Full Optimization:** Test the final queries using query rewriting, indexes or both. Remove the indexes created during the previous tests before running this section, since the script creates them again.
+   - **3. Full Optimization:** Test the final queries using query rewriting, indexes or both. Remove the indexes created during the previous tests before running this section, since the script creates them again.
 5. The `indexes.sql` file contains the indexes designed for PostgreSQL, including an alternative index that was tested and removed. Use this file to install the indexes if they are not already present.
 6. The `optimization.sql` file contains the final versions of the 5 optimized queries without the profiling commands. Run these queries after the final indexes have been created.
 
